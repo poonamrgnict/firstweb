@@ -1,0 +1,31 @@
+<!DOCTYPE>
+<html>
+<head>
+<title>Pop-up</title>
+<script>
+function showDate(){
+var today=new Date();
+document.getElementById("datebox").value=today;
+}
+function findfactorial(){
+var n=parseInt(prompt("Enter a number:"));
+var fact=1;
+for(var i=1; i<=n;i++)
+{
+fact=fact*i;
+console.log(i);
+}
+alert("The factorial of"+n+"is"+(fact));
+}
+</script>
+<body>
+<h2>Display date in in the textbox</h2>
+<input type="text" id="datebox" size="40">
+<button onclick="showDate()">DisplayDate</button>
+<br><br><hr><br>
+<h2>Factorial prompt</h2>
+<button onclick="findfactorial()">Find Factorial</button>
+
+</body>
+</head>
+</html>
